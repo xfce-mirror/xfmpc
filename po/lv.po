@@ -76,7 +76,7 @@ msgstr "_Iestatījumi"
 
 #: src/extended-interface.vala:111
 msgid "_Shortcuts"
-msgstr "Ī_sinājumtaustiņi"
+msgstr "Saī_snes"
 
 #: src/extended-interface.vala:115
 msgid "_About"
@@ -260,7 +260,7 @@ msgstr "%D: disks"
 #: src/preferences-dialog.vala:205
 #, c-format
 msgid "%f: File"
-msgstr "%f: fails"
+msgstr "%f: datne"
 
 #: src/preferences-dialog.vala:210
 #, c-format
@@ -283,7 +283,7 @@ msgstr "Aizvērt"
 
 #: src/shortcuts-dialog.vala:28
 msgid "Xfmpc Shortcuts"
-msgstr "Xfmpc īsinājumtaustiņi"
+msgstr "Xfmpc saīsnes"
 
 #: src/shortcuts-dialog.vala:29
 msgid "Control your MPD client with your keyboard"
@@ -328,7 +328,7 @@ msgstr "Meklēt datubāzē: ALT+d"
 
 #: src/song-dialog.vala:48
 msgid "File"
-msgstr "Fails"
+msgstr "Datne"
 
 #: src/song-dialog.vala:56
 msgid "Artist"
