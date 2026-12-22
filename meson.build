@@ -2,7 +2,7 @@ project(
   'xfmpc',
   'vala',
   'c',
-version : '0.4.0-dev',
+version : '0.4.1',
   license : 'GPL-2.0-or-later',
   meson_version : '>= 0.54.0',
   default_options : ['c_std=gnu11', 'buildtype=debugoptimized', 'warning_level=2']
@@ -10,7 +10,7 @@ version : '0.4.0-dev',
 
 project_namespace = 'apps'
 pkgdatadir = get_option('prefix') / get_option('datadir') / meson.project_name()
-copyright_year = '2025'
+copyright_year = '2026'
 
 vala = meson.get_compiler('vala')
 cc = meson.get_compiler('c')
